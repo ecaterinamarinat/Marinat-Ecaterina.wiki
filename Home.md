@@ -2,4 +2,14 @@ Proiectul Nr1 este un site web pentru magazinul online "Tiffani & Co". Website-u
 
 ![](https://mir-s3-cdn-cf.behance.net/project_modules/fs/d9c80669540829.5b852dd4a4dac.jpg)
 
-Resursele folosite: la proiect vor lucra 
+Resursele folosite: 
+-Project manager;
+-3 Web Developers
+-1 Tester
+-1 Web Designer
+-1 Analist
+
+Limbajele folosite:
+-HTML
+-CSS
+-JavaScript
