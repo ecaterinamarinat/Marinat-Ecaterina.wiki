@@ -1,0 +1,2 @@
+
+Low-level coding languages have a lower level of abstraction, and as you might expect, are the opposite of high-level languages. They are closer to binary and farther from human language. Low-level languages are harder to learn and use, but offer more functionality and direct control over the computer. They allow programmers to create far more detailed and efficient computer software. 
